@@ -24,8 +24,15 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   }
 
   return {
-    title: `${service.title} | Karvio`,
-    description: service.subtitle,
+    title: `${service.title} | Karvio Winterthur`,
+    description: `${service.subtitle} Mehr dazu bei Karvio – persönliche Beratung in Winterthur und online in der Schweiz.`,
+    keywords: [
+      "IT Support Winterthur",
+      "Karriereberatung Winterthur",
+      "Bewerbungsservice Winterthur",
+      "Lehrstellenbegleitung Winterthur",
+      "IT Hilfe Winterthur",
+    ],
   };
 }
 
@@ -46,6 +53,11 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         <p className="mt-5 text-sm font-semibold uppercase tracking-wide text-sky-700">Karvio Leistung</p>
         <h1 className="mt-2 text-4xl font-bold tracking-tight text-slate-900">{service.title}</h1>
         <p className="mt-4 text-lg text-slate-700">{service.subtitle}</p>
+        <p className="mt-4 max-w-3xl text-slate-600">
+          In Winterthur und in der Schweiz unterstützt Karvio mit klarer Beratung und pragmatischer Umsetzung. Ob Sie
+          IT Hilfe Winterthur, Bewerbungsservice Winterthur oder Lehrstellenbegleitung Winterthur suchen – wir
+          verbinden Bewerbungsunterlagen Schweiz, digitale Kompetenz und persönliches Karrierecoaching Schweiz.
+        </p>
       </section>
 
       <section className="mx-auto max-w-5xl px-6 pb-8 sm:px-10">

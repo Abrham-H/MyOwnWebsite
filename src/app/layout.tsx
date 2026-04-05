@@ -13,19 +13,29 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const seoKeywords = [
+  "IT Support Winterthur",
+  "Karriereberatung Winterthur",
+  "Bewerbungsservice Winterthur",
+  "Lehrstellenbegleitung Winterthur",
+  "IT Hilfe Winterthur",
+  "Informatik Support Winterthur",
+  "Bewerbungscoaching Winterthur",
+  "Lehrstelle Schweiz",
+  "Bewerbungsunterlagen Schweiz",
+  "IT Beratung Winterthur",
+  "Karrierecoaching Schweiz",
+  "Laufbahnberatung Winterthur",
+  "PC Hilfe Winterthur",
+  "Digitale Kompetenz Winterthur",
+  "IT Support KMU Winterthur",
+];
+
 export const metadata: Metadata = {
-  title: "Karvio | IT Support & Karriereberatung Schweiz",
+  title: "Karvio | IT Support & Karriereberatung Winterthur",
   description:
-    "Karvio bietet IT Support, Bewerbungsservice und Karrierebegleitung in der Schweiz. Lebenslauf, Lehrstellenbewerbung und digitale Kompetenz – persönlich und professionell.",
-  keywords: [
-    "IT Support Schweiz",
-    "Karriereberatung Schweiz",
-    "Bewerbungsservice Schweiz",
-    "Lebenslauf schreiben lassen",
-    "Lehrstelle Bewerbung Hilfe",
-    "Digitale Kompetenzen Kurs",
-    "ATS Lebenslauf Schweiz",
-  ],
+    "Persönliche IT-Hilfe, Karriereberatung und Bewerbungsservice in Winterthur. Karvio begleitet Sie vom Erstgespräch bis zum Ziel.",
+  keywords: seoKeywords,
   robots: {
     index: true,
     follow: true,
@@ -34,8 +44,9 @@ export const metadata: Metadata = {
     canonical: "https://karvio.ch",
   },
   openGraph: {
-    title: "Karvio | IT Support & Karriereberatung Schweiz",
-    description: "Persönliche IT- und Karriereberatung in der Schweiz. Wir begleiten Sie vom ersten Gespräch bis zum Ziel.",
+    title: "Karvio | IT Support & Karriereberatung Winterthur",
+    description:
+      "Persönliche IT-Hilfe, Karriereberatung und Bewerbungsservice in Winterthur. Karvio begleitet Sie vom Erstgespräch bis zum Ziel.",
     url: "https://karvio.ch",
     type: "website",
     locale: "de_CH",
@@ -49,9 +60,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="de">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-YL51RXTY6P"
           strategy="afterInteractive"

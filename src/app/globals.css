@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic&display=swap');
 @import "tailwindcss";
 
 :root {
@@ -16,4 +17,10 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Tigrinya (Ge'ez) uses a dedicated Ethiopic font. */
+html[lang="ti"] body {
+  font-family: "Noto Sans Ethiopic", var(--font-geist-sans), Arial,
+    Helvetica, sans-serif;
 }

@@ -15,11 +15,11 @@ export const karvioServices: KarvioService[] = [
     slug: "it-support-beratung-schweiz",
     title: "IT Support & Beratung Schweiz",
     subtitle:
-      "Technische Hilfe für Privatpersonen und kleine Unternehmen (KMU) in der Schweiz - schnell und verständlich.",
+      "Technische Hilfe für Privatpersonen und KMU in der Schweiz – persönlich, schnell und verständlich.",
     image: "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=1400&q=80",
-    imageAlt: "IT Support Arbeitsplatz mit Laptop und Technikgeräten",
+    imageAlt: "IT-Arbeitsplatz mit Laptop – IT Support Winterthur und Hilfe für Privathaushalte und KMU",
     intro:
-      "Wir helfen bei akuten IT-Problemen und verbessern gleichzeitig Stabilität, Sicherheit und Geschwindigkeit Ihrer Geräte.",
+      "Vor Ort in Winterthur oder remote unterstützen wir Sie bei PC, WLAN und Software. Anliegen rund um IT Support Winterthur klären wir verständlich; für Betriebe bieten wir IT Support KMU Winterthur, wenn regelmässig jemand an Ihrer Seite fehlt. Privathaushalte erhalten zielgerichtete IT Hilfe Winterthur – mit klaren Diagnosen und nachvollziehbaren Schritten.",
     points: [
       "Systemreinigung und Optimierung zur Leistungsverbesserung",
       "Datenschutz und Datenverlust-Prävention",
@@ -40,11 +40,12 @@ export const karvioServices: KarvioService[] = [
   {
     slug: "bewerbungsservice-schweiz",
     title: "Bewerbungsservice Schweiz",
-    subtitle: "Professionelle Bewerbungsunterlagen nach Schweizer Standard - für mehr Einladungen.",
+    subtitle:
+      "Professionelle Bewerbungsunterlagen nach Schweizer Standard – für mehr Klarheit und bessere Chancen.",
     image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1400&q=80",
-    imageAlt: "Professionelle Bewerbung auf Laptop und Schreibtisch",
+    imageAlt: "Bewerbungsunterlagen auf dem Schreibtisch – Bewerbungsservice Winterthur",
     intro:
-      "Wir optimieren Ihre Bewerbung so, dass sie professionell wirkt, ATS-tauglich ist und exakt zum Zielprofil passt.",
+      "Wenn Sie Bewerbungsunterlagen erstellen lassen Winterthur und Umgebung möchten, strukturieren wir Lebenslauf und Begleitschreiben so, dass sie professionell wirken und zum Zielprofil passen. Bewerbungscoaching Winterthur ergänzt das Gespräch, damit Sie sich im Ablauf sicher fühlen.",
     points: [
       "Schweizer Lebenslauf (Swiss CV Standard)",
       "Motivationsschreiben mit ATS-Optimierung",
@@ -62,11 +63,12 @@ export const karvioServices: KarvioService[] = [
   {
     slug: "lehrstellenbegleitung-schweiz",
     title: "Lehrstellenbegleitung Schweiz",
-    subtitle: "Strukturierte Begleitung für Jugendliche und Eltern - von der Berufswahl bis zur Zusage.",
+    subtitle:
+      "Strukturierte Begleitung für Jugendliche und Eltern – von der Berufswahl bis zur Bewerbung.",
     image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=80",
-    imageAlt: "Jugendliche bei Beratungsgespräch zur Lehrstelle",
+    imageAlt: "Jugendliche im Beratungsgespräch – Lehrstellenbegleitung Winterthur und Weg zur Lehrstelle Schweiz",
     intro:
-      "Wir begleiten den gesamten Prozess praxisnah, damit aus Unsicherheit ein klarer Fahrplan und messbare Fortschritte werden.",
+      "Mit Lehrstellenbegleitung Winterthur schaffen wir Klarheit im Schweizer Bildungssystem und beim Bewerbungsprozess. Jugendliche und Eltern erhalten einen Fahrplan, der auch dann trägt, wenn die Suche nach einer Lehrstelle in der Schweiz überwältigend wirkt.",
     points: [
       "Erklärung des Schweizer Bildungssystems",
       "Unterstützung bei Berufswahl und Entscheidungsfindung",
@@ -84,11 +86,12 @@ export const karvioServices: KarvioService[] = [
   {
     slug: "digitale-kompetenz-kurs-schweiz",
     title: "Digitale Kompetenz Kurs Schweiz",
-    subtitle: "Fit für den Schweizer Arbeitsmarkt - mit praxisnahen digitalen Grundlagen.",
+    subtitle:
+      "Praxisnahe digitale Grundlagen – fit für Bewerbung und Berufsalltag.",
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=80",
-    imageAlt: "Digitale Schulung mit Laptop und Online-Meeting",
+    imageAlt: "Schulung am Laptop – digitale Kompetenz Winterthur und Online-Meeting",
     intro:
-      "Der Kurs vermittelt die digitalen Kernkompetenzen, die im Berufsalltag und in Bewerbungsprozessen erwartet werden.",
+      "Digitale Kompetenz Winterthur aufzubauen lohnt sich für Bewerbungen und den Arbeitsalltag: vom sicheren Umgang mit E-Mail und Cloud bis zu professionellem Auftreten in Online-Meetings. Der Fokus liegt auf Übungen, die Sie im Alltag wirklich brauchen.",
     points: [
       "Professionelle E-Mail-Erstellung und -Nutzung",
       "Ordnerstruktur und Cloud (OneDrive / Google Drive)",
