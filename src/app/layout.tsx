@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
+import JsonLd from "@/components/JsonLd";
+import { getRootJsonLdGraph } from "@/lib/schema-org";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -73,6 +75,7 @@ export default function RootLayout({
             gtag('config', 'G-YL51RXTY6P');
           `}
         </Script>
+        <JsonLd data={getRootJsonLdGraph()} />
         {children}
       </body>
     </html>

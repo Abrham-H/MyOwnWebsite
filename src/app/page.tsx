@@ -1,5 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
+import JsonLd from "@/components/JsonLd";
+import { homeFaqItems, getHomePageJsonLd } from "@/lib/schema-org";
 import { karvioServices } from "@/lib/karvio-services";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 
@@ -34,6 +36,7 @@ const audiences = [
 export default function Home() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
+      <JsonLd data={getHomePageJsonLd()} />
       <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
         <div className="mx-auto max-w-6xl px-6 py-4 sm:px-10 lg:px-16">
           <nav className="flex flex-wrap items-center justify-between gap-3">
@@ -170,6 +173,23 @@ export default function Home() {
             </a>
           </div>
           <p className="mt-4 text-sm text-slate-600">Erstgespräch 30 Minuten – online oder vor Ort in der Schweiz.</p>
+        </div>
+      </section>
+
+      <section id="faq" className="mx-auto max-w-6xl px-6 pb-12 sm:px-10 lg:px-16">
+        <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm sm:p-10">
+          <h2 className="text-3xl font-bold tracking-tight text-slate-900">Häufige Fragen</h2>
+          <div className="mt-6 space-y-3">
+            {homeFaqItems.map((item) => (
+              <details
+                key={item.q}
+                className="rounded-xl border border-slate-200 bg-slate-50 p-4 [&_summary::-webkit-details-marker]:hidden"
+              >
+                <summary className="cursor-pointer font-semibold text-slate-900">{item.q}</summary>
+                <p className="mt-2 text-sm leading-relaxed text-slate-700">{item.a}</p>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
 

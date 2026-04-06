@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import JsonLd from "@/components/JsonLd";
+import { getLeistungJsonLd } from "@/lib/schema-org";
 import { karvioServices } from "@/lib/karvio-services";
 
 type ServicePageProps = {
@@ -46,6 +48,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900">
+      <JsonLd data={getLeistungJsonLd(slug, service.title)} />
       <section className="mx-auto max-w-5xl px-6 pb-8 pt-12 sm:px-10">
         <Link href="/leistungen" className="text-sm font-semibold text-sky-700 hover:text-sky-800">
           ← Alle Leistungen
