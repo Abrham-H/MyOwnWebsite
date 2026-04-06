@@ -103,14 +103,18 @@ export default async function ServiceDetailTiPage({
             {t.serviceDetail?.resultTitle}
           </h3>
           <p className="mt-4 text-slate-700">{service.outcome}</p>
-          <a
-            href="https://calendly.com/abrham-habtom/30min"
-            target="_blank"
-            rel="noreferrer"
-            className="mt-6 inline-flex rounded-xl bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-700"
-          >
-            {t.serviceDetail?.cta}
-          </a>
+          <div className="mt-6">
+            <a
+              href="https://calendly.com/abrham-habtom/30min"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex min-h-[44px] items-center rounded-xl bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-700"
+            >
+              {t.serviceDetail?.cta}
+            </a>
+            <p className="mt-2 text-xs font-medium text-sky-800">{t.serviceDetail?.ctaSubline}</p>
+            <p className="mt-1 text-xs text-slate-600">{t.serviceDetail?.ctaHint}</p>
+          </div>
         </article>
       </section>
     </main>

@@ -75,6 +75,10 @@ export default function TiHomePage() {
               {t.home?.ctaBooking}
             </a>
           </div>
+          <div className="mt-6 max-w-2xl space-y-2 border-t border-sky-200/70 pt-6">
+            <p className="text-sm font-semibold tracking-wide text-sky-800">{t.home?.ctaBookingSubline}</p>
+            <p className="text-sm leading-relaxed text-slate-600">{t.home?.ctaSocialProof}</p>
+          </div>
         </div>
       </section>
 
@@ -122,6 +126,10 @@ export default function TiHomePage() {
               078 313 00 13
             </a>
           </div>
+          <div className="mt-6 max-w-2xl space-y-2 border-t border-sky-200/70 pt-5">
+            <p className="text-sm font-semibold tracking-wide text-sky-800">{t.home?.contactBookingSubline}</p>
+            <p className="text-sm leading-relaxed text-slate-600">{t.home?.contactSocialProof}</p>
+          </div>
         </div>
       </section>
 
@@ -148,6 +156,10 @@ export default function TiHomePage() {
         <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm sm:p-10">
           <h2 className="text-3xl font-bold tracking-tight text-slate-900">{t.home?.bookingTitle}</h2>
           <p className="mt-3 max-w-3xl text-slate-700">{t.home?.bookingText}</p>
+          <div className="mt-4 max-w-2xl space-y-1">
+            <p className="text-sm font-semibold tracking-wide text-sky-800">{t.home?.bookingSubline}</p>
+            <p className="text-sm leading-relaxed text-slate-600">{t.home?.bookingSocialProof}</p>
+          </div>
           <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200">
             <iframe src={BOOKING_URL} title={t.home?.bookingIframeTitle} className="h-[780px] w-full" loading="lazy" />
           </div>

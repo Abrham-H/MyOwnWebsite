@@ -5,7 +5,7 @@ import { karvioServices } from "@/lib/karvio-services";
 export const metadata: Metadata = {
   title: "Leistungen | IT Support & Karriereberatung Winterthur | Karvio",
   description:
-    "Überblick über Karvio in Winterthur: IT-Support, Karriereberatung, Bewerbung, Lehrstellenbegleitung und digitale Kompetenz – mit Details zu Ablauf und Zielgruppe.",
+    "Überblick über Karvio in Winterthur: IT-Support, Karriereberatung, Bewerbung, Lehrstellenbegleitung, Webdesign mit SEO und digitale Kompetenz – mit Details zu Ablauf und Zielgruppe.",
 };
 
 export default function ServicesOverviewPage() {
@@ -16,11 +16,11 @@ export default function ServicesOverviewPage() {
           ← Zurück zu Karvio
         </Link>
         <h1 className="mt-4 text-4xl font-bold tracking-tight text-slate-900">Leistungen im Überblick</h1>
-        <h2 className="mt-3 text-xl font-semibold text-slate-800">IT Support Winterthur, Karriere & Bewerbung</h2>
+        <h2 className="mt-3 text-xl font-semibold text-slate-800">IT Support Winterthur, Karriere, Web & Bewerbung</h2>
         <p className="mt-3 max-w-3xl text-slate-600">
-          Wählen Sie eine Leistung für Details, Ablauf und Zielgruppe. Ob IT Beratung Winterthur, Bewerbungscoaching,
-          Begleitung zur Lehrstelle Schweiz oder PC Hilfe Winterthur – die Inhalte sind praxisnah und auf Ihre Situation
-          zugeschnitten.
+          Wählen Sie eine Leistung für Details, Ablauf und Zielgruppe. Ob IT Beratung Winterthur, Webdesign mit SEO,
+          Bewerbungscoaching, Begleitung zur Lehrstelle Schweiz oder PC Hilfe Winterthur – die Inhalte sind praxisnah und
+          auf Ihre Situation zugeschnitten.
         </p>
       </section>
 

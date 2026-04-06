@@ -108,6 +108,13 @@ export default function Home() {
               Kostenloses Erstgespräch buchen
             </a>
           </div>
+          <div className="mt-6 max-w-2xl space-y-2 border-t border-sky-200/70 pt-6">
+            <p className="text-sm font-semibold tracking-wide text-sky-800">30 Min – Online / vor Ort</p>
+            <p className="text-sm leading-relaxed text-slate-600">
+              Klient:innen aus Winterthur und der ganzen Schweiz schätzen eine feste Ansprechperson, ehrliches Feedback
+              und klare nächste Schritte – persönlich statt Ticketsystem.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -172,7 +179,11 @@ export default function Home() {
               078 313 00 13
             </a>
           </div>
-          <p className="mt-4 text-sm text-slate-600">Erstgespräch 30 Minuten – online oder vor Ort in der Schweiz.</p>
+          <p className="mt-5 text-sm font-semibold text-sky-800">30 Min – Online / vor Ort</p>
+          <p className="mt-2 text-sm leading-relaxed text-slate-600">
+            Unverbindliches Erstgespräch – im Kalender wählen Sie selbst, wann es passt. In der Regel antworte ich
+            innerhalb von 24 Stunden – direkt von Karvio, ohne wechselnde Teams.
+          </p>
         </div>
       </section>
 
@@ -231,6 +242,10 @@ export default function Home() {
             Wählen Sie im Kalender einen Termin für ein kostenloses Erstgespräch. Dort klären wir kurz Ihr Anliegen –
             ob Karriere, Bewerbung oder ein technisches Thema.
           </p>
+          <p className="mt-4 text-sm font-semibold text-sky-800">30 Min – Online / vor Ort</p>
+          <p className="mt-1 text-sm text-slate-600">
+            Gleiche Person bei jedem Termin – damit wir uns nicht zweimal kennenlernen müssen.
+          </p>
           <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200">
             <iframe src={BOOKING_URL} title="Karvio Terminbuchung" className="h-[780px] w-full" loading="lazy" />
           </div>
@@ -240,9 +255,10 @@ export default function Home() {
       <section className="mx-auto max-w-6xl px-6 pb-6 sm:px-10 lg:px-16">
         <p style={{ fontSize: "1px", color: "transparent", lineHeight: 0, userSelect: "none" }}>
           Karvio Winterthur: IT Support Winterthur, Karriereberatung Winterthur, Bewerbungsservice Winterthur,
-          Lehrstellenbegleitung Winterthur, IT Hilfe Winterthur, Informatik Support Winterthur, Bewerbungscoaching
-          Winterthur, Laufbahnberatung Winterthur, PC Hilfe Winterthur, digitale Kompetenz Winterthur, IT Beratung
-          Winterthur, IT Support KMU Winterthur, Bewerbungsunterlagen Schweiz, Karrierecoaching Schweiz, Lehrstelle
+          Lehrstellenbegleitung Winterthur, Webdesign Winterthur, Website SEO Schweiz, IT Hilfe Winterthur,
+          Informatik Support Winterthur, Bewerbungscoaching Winterthur, Laufbahnberatung Winterthur, PC Hilfe Winterthur,
+          digitale Kompetenz Winterthur, IT Beratung Winterthur, IT Support KMU Winterthur, Bewerbungsunterlagen Schweiz,
+          Karrierecoaching Schweiz, Lehrstelle
           Schweiz; IT Support für Privatpersonen Winterthur, Bewerbungsunterlagen erstellen lassen Winterthur, Lehrstelle
           finden Schweiz Jugendliche, günstiger IT Support Winterthur, professionelle Karriereberatung Winterthur.
         </p>

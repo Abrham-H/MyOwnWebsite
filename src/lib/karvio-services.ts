@@ -107,4 +107,29 @@ export const karvioServices: KarvioService[] = [
     ],
     outcome: "Sicheres Auftreten in digitalen Tools und bessere Chancen im Schweizer Arbeitsmarkt.",
   },
+  {
+    slug: "webdesign-website-seo-schweiz",
+    title: "Webdesign & Websites mit SEO",
+    subtitle:
+      "Websites mit individuellem oder variantenreichem Design plus technische SEO und Kennzahlen – damit Sie online auffallen und gefunden werden.",
+    image: "https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1400&q=80",
+    imageAlt: "Webdesign und Laptop – individuelle Website und SEO für KMU in der Schweiz",
+    intro:
+      "Ob Neustart, Relaunch oder erste Firmenwebsite: Wir planen Auftritt und Struktur so, dass Ihre Site zu Marke und Angebot passt. Verschiedene Design-Richtungen sind möglich – von klar-minimal bis ausdrucksstark. Parallel richten wir SEO-Grundlagen ein: saubere Seitenstruktur, Meta-Daten, Performance und nachvollziehbare Kennzahlen, damit Sie sehen, was wirkt.",
+    points: [
+      "Individuelles Layout oder wählbare Design-Varianten je nach Zielgruppe und Budget",
+      "Technische SEO: Struktur, Meta-Tags, interne Verlinkung, für Sitemaps geeignete Seitenlogik",
+      "Ladezeiten und Nutzererfahrung (Core Web Vitals) im Blick",
+      "Content-Gliederung, damit Suchmaschinen und Besucher Ihr Angebot schnell erfassen",
+      "Optional: Einrichtung von Messgrössen (z. B. Search Console, Analytics) und kurze Einweisung",
+      "Wartung, Updates und Erweiterungen nach Absprache",
+    ],
+    audience: [
+      "KMU und Selbstständige ohne eigene Web-Abteilung",
+      "Vereine und lokale Betriebe mit neuem Online-Auftritt",
+      "Alle, die von starren Baukästen zu mehr Kontrolle und besserer Auffindbarkeit wechseln wollen",
+    ],
+    outcome:
+      "Eine professionelle Website, die zu Ihrer Marke passt und mit soliden SEO-Metriken messbar aufgestellt ist.",
+  },
 ];

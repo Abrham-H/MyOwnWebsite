@@ -34,6 +34,8 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
       "Bewerbungsservice Winterthur",
       "Lehrstellenbegleitung Winterthur",
       "IT Hilfe Winterthur",
+      "Webdesign Winterthur",
+      "Website SEO Schweiz",
     ],
   };
 }
@@ -93,14 +95,18 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         <article className="rounded-2xl border border-sky-100 bg-sky-50 p-6 shadow-sm">
           <h3 className="text-xl font-semibold text-slate-900">Ergebnis</h3>
           <p className="mt-4 text-slate-700">{service.outcome}</p>
-          <a
-            href="https://calendly.com/abrham-habtom/30min"
-            target="_blank"
-            rel="noreferrer"
-            className="mt-6 inline-flex rounded-xl bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-700"
-          >
-            Erstgespräch buchen
-          </a>
+          <div className="mt-6">
+            <a
+              href="https://calendly.com/abrham-habtom/30min"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex min-h-[44px] items-center rounded-xl bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-700"
+            >
+              Erstgespräch buchen
+            </a>
+            <p className="mt-2 text-xs font-medium text-sky-800">30 Min – Online / vor Ort</p>
+            <p className="mt-1 text-xs text-slate-600">Kostenlos &amp; unverbindlich · Kalender: nächster freier Slot</p>
+          </div>
         </article>
       </section>
     </main>
