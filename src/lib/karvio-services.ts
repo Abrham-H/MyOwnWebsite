@@ -8,34 +8,66 @@ export type KarvioService = {
   points: string[];
   audience: string[];
   outcome: string;
+  /** Optional page-specific SEO texts; without them the generic ones are used. */
+  metaTitle?: string;
+  metaDescription?: string;
+  lead?: string;
+  steps?: { title: string; text: string }[];
+  faq?: { question: string; answer: string }[];
 };
 
 export const karvioServices: KarvioService[] = [
   {
     slug: "it-support-beratung-schweiz",
-    title: "IT Support & Beratung Schweiz",
+    title: "IT-Support Winterthur",
     subtitle:
-      "Technische Hilfe für Privatpersonen und KMU in der Schweiz – persönlich, schnell und verständlich.",
+      "PC-Hilfe und IT-Support für Privatpersonen und kleine Unternehmen in Winterthur – persönlich, verständlich, auch abends und am Samstag.",
+    metaTitle: "IT-Support Winterthur: PC-Hilfe abends und samstags | Karvio",
+    metaDescription:
+      "PC-Hilfe und IT-Support in Winterthur für Privatpersonen und KMU. Vor Ort oder per Fernwartung, abends und am Samstag. Erstgespräch kostenlos: 078 313 00 13.",
+    lead: "Der Computer ist langsam, das WLAN bricht ab oder der Drucker streikt? Karvio hilft Ihnen in Winterthur und Umgebung vor Ort oder aus der Ferne. Sie sprechen immer mit derselben Person und bekommen eine Erklärung, die Sie verstehen.",
     image: "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=1400&q=80",
-    imageAlt: "IT-Arbeitsplatz mit Laptop – IT Support Winterthur und Hilfe für Privathaushalte und KMU",
+    imageAlt: "Arbeitsplatz mit Laptop – IT-Support in Winterthur",
     intro:
-      "Vor Ort in Winterthur oder remote unterstützen wir Sie bei PC, WLAN und Software. Anliegen rund um IT Support Winterthur klären wir verständlich; für Betriebe bieten wir IT Support KMU Winterthur, wenn regelmässig jemand an Ihrer Seite fehlt. Privathaushalte erhalten zielgerichtete IT Hilfe Winterthur – mit klaren Diagnosen und nachvollziehbaren Schritten.",
+      "Viele Menschen haben tagsüber keine Zeit für Computerprobleme. Darum sind wir unter der Woche abends und am Samstag für Sie da. Zuerst klären wir, was das Problem ist. Dann sagen wir Ihnen, was sich lohnt und was nicht.",
     points: [
-      "Systemreinigung und Optimierung zur Leistungsverbesserung",
-      "Datenschutz und Datenverlust-Prävention",
-      "Computersicherheit und Virenschutz",
-      "PC- und Notebook-Service",
-      "Aufrüstung und Upgrades",
-      "Beratung beim Neukauf von Geräten",
-      "Software-Installationen und Konfigurationen",
-      "Hilfe mit E-Mail, WLAN, Smartphone, Drucker und mehr",
+      "Langsamen PC oder Laptop bereinigen und beschleunigen",
+      "WLAN, Drucker, E-Mail und Smartphone einrichten",
+      "Schutz vor Viren und Betrugsversuchen",
+      "Datensicherung einrichten, damit nichts verloren geht",
+      "Programme installieren und richtig einstellen",
+      "Aufrüsten statt neu kaufen, wenn es sich lohnt",
+      "Beratung beim Kauf eines neuen Geräts",
+    ],
+    steps: [
+      { title: "Kurz melden", text: "Sie rufen an, schreiben oder buchen online ein kostenloses Erstgespräch von 30 Minuten." },
+      { title: "Problem klären", text: "Wir schauen gemeinsam, was nicht funktioniert, und besprechen Aufwand und Kosten, bevor es losgeht." },
+      { title: "Lösen und erklären", text: "Wir beheben das Problem bei Ihnen in Winterthur oder per Fernwartung und zeigen Ihnen, was gemacht wurde." },
+    ],
+    faq: [
+      {
+        question: "Kommen Sie auch zu mir nach Hause?",
+        answer: "Ja, in Winterthur und Umgebung. Vieles lässt sich auch per Fernwartung lösen, dann sparen Sie sich den Termin vor Ort.",
+      },
+      {
+        question: "Was kostet der IT-Support?",
+        answer: "Das Erstgespräch ist kostenlos. Danach verrechnen wir nach Aufwand. Was es ungefähr kostet, besprechen wir, bevor wir anfangen.",
+      },
+      {
+        question: "Wann haben Sie Zeit?",
+        answer: "Montag bis Freitag am Abend ab 18 Uhr und am Samstag. In der Regel melden wir uns innerhalb von 24 Stunden.",
+      },
+      {
+        question: "Helfen Sie auch kleinen Unternehmen?",
+        answer: "Ja. Wir unterstützen Selbstständige und kleine Betriebe bei Geräten, E-Mail, WLAN und Datensicherung, einmalig oder regelmässig.",
+      },
     ],
     audience: [
-      "Privatpersonen mit technischem Unterstützungsbedarf",
-      "KMU mit laufenden IT-Aufgaben",
-      "Selbstständige mit Bedarf an schneller Lösung",
+      "Privatpersonen, die Hilfe mit PC, Handy oder WLAN brauchen",
+      "Selbstständige und kleine Unternehmen ohne eigene IT-Abteilung",
+      "Alle, die sich eine geduldige und verständliche Erklärung wünschen",
     ],
-    outcome: "Ein stabiles, sicheres und effizient funktionierendes System für Alltag und Arbeit.",
+    outcome: "Ihre Geräte laufen wieder, Ihre Daten sind gesichert, und Sie wissen, an wen Sie sich beim nächsten Mal wenden.",
   },
   {
     slug: "bewerbungsservice-schweiz",

@@ -252,18 +252,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-6 pb-6 sm:px-10 lg:px-16">
-        <p style={{ fontSize: "1px", color: "transparent", lineHeight: 0, userSelect: "none" }}>
-          Karvio Winterthur: IT Support Winterthur, Karriereberatung Winterthur, Bewerbungsservice Winterthur,
-          Lehrstellenbegleitung Winterthur, Webdesign Winterthur, Website SEO Schweiz, IT Hilfe Winterthur,
-          Informatik Support Winterthur, Bewerbungscoaching Winterthur, Laufbahnberatung Winterthur, PC Hilfe Winterthur,
-          digitale Kompetenz Winterthur, IT Beratung Winterthur, IT Support KMU Winterthur, Bewerbungsunterlagen Schweiz,
-          Karrierecoaching Schweiz, Lehrstelle
-          Schweiz; IT Support für Privatpersonen Winterthur, Bewerbungsunterlagen erstellen lassen Winterthur, Lehrstelle
-          finden Schweiz Jugendliche, günstiger IT Support Winterthur, professionelle Karriereberatung Winterthur.
-        </p>
-      </section>
-
       <footer className="border-t border-slate-200 bg-white">
         <div className="mx-auto grid max-w-6xl gap-8 px-6 py-10 text-sm sm:grid-cols-2 sm:px-10 lg:grid-cols-3 lg:px-16">
           <div>

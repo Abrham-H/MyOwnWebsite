@@ -27,8 +27,10 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   }
 
   return {
-    title: `${service.title} | Karvio Winterthur`,
-    description: `${service.subtitle} Mehr dazu bei Karvio – persönliche Beratung in Winterthur und online in der Schweiz.`,
+    title: service.metaTitle ?? `${service.title} | Karvio Winterthur`,
+    description:
+      service.metaDescription ??
+      `${service.subtitle} Mehr dazu bei Karvio – persönliche Beratung in Winterthur und online in der Schweiz.`,
     keywords: [
       "IT Support Winterthur",
       "Karriereberatung Winterthur",
@@ -60,9 +62,8 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         <h1 className="mt-2 text-4xl font-bold tracking-tight text-slate-900">{service.title}</h1>
         <p className="mt-4 text-lg text-slate-700">{service.subtitle}</p>
         <p className="mt-4 max-w-3xl text-slate-600">
-          In Winterthur und in der Schweiz unterstützt Karvio mit klarer Beratung und pragmatischer Umsetzung. Ob Sie
-          IT Hilfe Winterthur, Bewerbungsservice Winterthur oder Lehrstellenbegleitung Winterthur suchen – wir
-          verbinden Bewerbungsunterlagen Schweiz, digitale Kompetenz und persönliches Karrierecoaching Schweiz.
+          {service.lead ??
+            "In Winterthur und in der ganzen Schweiz unterstützt Karvio Sie mit klarer Beratung und pragmatischer Umsetzung – persönlich vor Ort oder online."}
         </p>
       </section>
 
@@ -82,6 +83,37 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           </ul>
         </div>
       </section>
+
+      {service.steps && (
+        <section className="mx-auto max-w-5xl px-6 pb-8 sm:px-10">
+          <h2 className="text-2xl font-semibold text-slate-900">So läuft es ab</h2>
+          <ol className="mt-5 grid gap-4 sm:grid-cols-3">
+            {service.steps.map((step, index) => (
+              <li key={step.title} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                <p className="text-sm font-semibold text-sky-700">{index + 1}</p>
+                <h3 className="mt-1 font-semibold text-slate-900">{step.title}</h3>
+                <p className="mt-2 text-slate-700">{step.text}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      {service.faq && (
+        <section className="mx-auto max-w-5xl px-6 pb-8 sm:px-10">
+          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+            <h2 className="text-2xl font-semibold text-slate-900">Häufige Fragen</h2>
+            <dl className="mt-5 space-y-5">
+              {service.faq.map((item) => (
+                <div key={item.question}>
+                  <dt className="font-semibold text-slate-900">{item.question}</dt>
+                  <dd className="mt-1 text-slate-700">{item.answer}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      )}
 
       {slug === REFERENCES_SERVICE_SLUG && (
         <section id="referenzen" className="mx-auto max-w-5xl px-6 pb-8 sm:px-10">
