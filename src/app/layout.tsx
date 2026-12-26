@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import JsonLd from "@/components/JsonLd";
 import { getRootJsonLdGraph } from "@/lib/schema-org";
+import { SITE_URL } from "@/lib/site-config";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -34,6 +35,7 @@ const seoKeywords = [
 ];
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Karvio | IT Support & Karriereberatung Winterthur",
   description:
     "Persönliche IT-Hilfe, Karriereberatung und Bewerbungsservice in Winterthur. Karvio begleitet Sie vom Erstgespräch bis zum Ziel.",
@@ -43,13 +45,14 @@ export const metadata: Metadata = {
     follow: true,
   },
   alternates: {
-    canonical: "https://karvio.ch",
+    // "./" resolves to the current page, so every page points to itself
+    canonical: "./",
   },
   openGraph: {
     title: "Karvio | IT Support & Karriereberatung Winterthur",
     description:
       "Persönliche IT-Hilfe, Karriereberatung und Bewerbungsservice in Winterthur. Karvio begleitet Sie vom Erstgespräch bis zum Ziel.",
-    url: "https://karvio.ch",
+    url: "./",
     type: "website",
     locale: "de_CH",
   },

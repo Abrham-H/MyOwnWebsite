@@ -1,5 +1,5 @@
 /** Canonical site URL for metadata, sitemap, and JSON-LD */
-export const SITE_URL = "https://karvio.ch";
+export const SITE_URL = "https://www.karvio.ch";
 
 export const business = {
   name: "Karvio",
