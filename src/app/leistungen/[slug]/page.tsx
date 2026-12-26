@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import { getLeistungJsonLd } from "@/lib/schema-org";
 import { karvioServices } from "@/lib/karvio-services";
+import { karvioReferences, REFERENCES_SERVICE_SLUG } from "@/lib/karvio-references";
 
 type ServicePageProps = {
   params: Promise<{ slug: string }>;
@@ -81,6 +82,41 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           </ul>
         </div>
       </section>
+
+      {slug === REFERENCES_SERVICE_SLUG && (
+        <section id="referenzen" className="mx-auto max-w-5xl px-6 pb-8 sm:px-10">
+          <h2 className="text-2xl font-semibold text-slate-900">Websites, die wir gebaut haben</h2>
+          <div className="mt-5 grid gap-6 sm:grid-cols-2">
+            {karvioReferences.map((reference) => (
+              <article
+                key={reference.url}
+                className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
+              >
+                <img
+                  src={reference.image}
+                  alt={reference.imageAlt}
+                  width={1200}
+                  height={900}
+                  className="h-auto w-full"
+                  loading="lazy"
+                />
+                <div className="p-6">
+                  <h3 className="text-xl font-semibold text-slate-900">{reference.name}</h3>
+                  <p className="mt-3 text-slate-700">{reference.description}</p>
+                  <a
+                    href={reference.url}
+                    target="_blank"
+                    rel="noopener"
+                    className="mt-4 inline-flex min-h-[44px] items-center text-sm font-semibold text-sky-700 hover:text-sky-800"
+                  >
+                    {reference.url.replace("https://", "")} ansehen →
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="mx-auto grid max-w-5xl gap-6 px-6 pb-20 sm:grid-cols-2 sm:px-10">
         <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
